@@ -1,0 +1,146 @@
+{
+  "@@locale": "en",
+  "appTitle": "Basra",
+  "language": "Language",
+  "restartGame": "Restart game",
+  "roundComplete": "Round complete",
+  "youLead": "You lead",
+  "botLeads": "Bot leads",
+  "firstToWins": "First to {score} points wins the match.",
+  "@firstToWins": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "you": "You",
+  "bot": "Bot",
+  "nextRound": "Next round",
+  "tieGame": "Tie game",
+  "youWin": "You win",
+  "botWins": "Basra Bot wins",
+  "finalScore": "Final Score",
+  "highScoreMoves": "High score: {score} • {moves} moves played",
+  "@highScoreMoves": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      },
+      "moves": {
+        "type": "int"
+      }
+    }
+  },
+  "playAgain": "Play again",
+  "scoreValue": "{score}",
+  "@scoreValue": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "scoreDetails": "{cards} cards • {basras} Basra",
+  "@scoreDetails": {
+    "placeholders": {
+      "cards": {
+        "type": "int"
+      },
+      "basras": {
+        "type": "int"
+      }
+    }
+  },
+  "liveRound": "Live round: +{humanPoints} / +{aiPoints}",
+  "@liveRound": {
+    "placeholders": {
+      "humanPoints": {
+        "type": "int"
+      },
+      "aiPoints": {
+        "type": "int"
+      }
+    }
+  },
+  "highScore": "High score: {score}",
+  "@highScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "deckCount": "Deck: {count}",
+  "@deckCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerStats": "{score} pts | {cards} cards | {basras} Basra",
+  "@playerStats": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      },
+      "cards": {
+        "type": "int"
+      },
+      "basras": {
+        "type": "int"
+      }
+    }
+  },
+  "aiHand": "AI hand: {count} cards",
+  "@aiHand": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hideOpponentCards": "Hide opponent cards",
+  "revealOpponentCards": "Reveal opponent cards",
+  "aiTurn": "AI turn",
+  "yourTurn": "Your turn",
+  "selectTableCards": "Select table cards to capture with {card}",
+  "@selectTableCards": {
+    "placeholders": {
+      "card": {
+        "type": "String"
+      }
+    }
+  },
+  "tableClear": "Table is clear",
+  "cardHistory": "Card history",
+  "moveCount": "{count} moves",
+  "@moveCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "collapseHistory": "Collapse history",
+  "expandHistory": "Expand history",
+  "hideHistory": "Hide",
+  "showHistory": "Show",
+  "noCardsPlayed": "No cards played yet",
+  "basra": "BASRA!",
+  "basraSwept": "{player} swept the table with {card}",
+  "@basraSwept": {
+    "placeholders": {
+      "player": {
+        "type": "String"
+      },
+      "card": {
+        "type": "String"
+      }
+    }
+  },
+  "basraPoints": "+10 Basra points",
+  "floor": "floor",
+  "yourHand": "Your hand"
+}
